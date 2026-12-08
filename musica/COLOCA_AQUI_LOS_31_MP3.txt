@@ -1,0 +1,20 @@
+CARPETA DE MÚSICA — GALAXIA CRIS × ZAI 3.7.7
+
+Copia aquí los 31 archivos MP3 originales que ya tienes.
+
+IMPORTANTE:
+- Pega los archivos MP3 directamente dentro de esta carpeta musica.
+- No crees otra carpeta adicional dentro de musica.
+- No cambies los nombres de los archivos.
+- Deben conservar el número inicial y el nombre original.
+- El reproductor de index.html, galaxia.html y carta.html ya está conectado a esta carpeta.
+
+Ejemplo:
+musica/
+  01 - A Dónde Vamos.mp3
+  02 - Algo Contigo.mp3
+  03 - Alguien que cuide de mí.mp3
+  ...
+  31 - YOKO.mp3
+
+No borres CATALOGO_MUSICAL.txt ni este archivo de instrucciones si quieres conservar la guía.
